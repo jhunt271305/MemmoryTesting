@@ -1,0 +1,359 @@
+======================================================================
+FIRST FIT SIMULATION
+======================================================================
+Memory @ 0: - - - - - - - - - - - - - - - - - - - -
+Time 1: Allocated Job 1
+Memory @ 1: 1 1 - - - - - - - - - - - - - - - - - -
+Time 2: Allocated Job 2
+Memory @ 2: 1 1 2 2 2 - - - - - - - - - - - - - - -
+Time 3: Allocated Job 3
+Memory @ 3: 1 1 2 2 2 3 3 3 3 - - - - - - - - - - -
+Time 4: Allocated Job 4
+Memory @ 4: 1 1 2 2 2 3 3 3 3 4 4 4 - - - - - - - -
+Time 5: Allocated Job 5
+Memory @ 5: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 - - - - - -
+Time 6: Allocated Job 6
+Memory @ 6: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 - - -
+Time 7: Allocated Job 7
+Memory @ 7: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 7 7 -
+Time 8: Job 1 ENDED
+Time 8: Job 8 WAITING
+Memory @ 8: - - 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 7 7 -
+Time 9: Job 3 ENDED
+Time 9: Job 9 WAITING
+Memory @ 9: - - 2 2 2 - - - - 4 4 4 5 5 6 6 6 7 7 -
+Time 10: Job 2 SLEEP
+Time 10: Job 4 SLEEP
+Time 10: Allocated Job 10
+Memory @ 10: 10 10 2 2 2 - - - - 4 4 4 5 5 6 6 6 7 7 -
+Time 11: Allocated Job 11
+Memory @ 11: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 6 6 6 7 7 -
+Time 12: Job 6 SLEEP
+Time 12: Replaced Sleeping Job 2
+Time 12: Replaced Sleeping Job 4
+Time 12: Replaced Sleeping Job 6
+Time 12: Job 12 WAITING
+Memory @ 12: 10 10 - - - 11 11 11 11 - - - 5 5 - - - 7 7 -
+Time 13: Job 7 SLEEP
+Time 13: Allocated Job 2
+Time 13: Allocated Job 4
+Time 13: Replaced Sleeping Job 7
+Time 13: Allocated Job 13
+Time 13: Job 7 WAITING
+Memory @ 13: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 13 13 13 13 13 -
+Time 14: Job 5 SLEEP
+Memory @ 14: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 13 13 13 13 13 -
+Memory @ 15: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 13 13 13 13 13 -
+Time 16: Job 13 ENDED
+Memory @ 16: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 - - - - - -
+Time 17: Job 11 ENDED
+Time 17: Job 4 SLEEP
+Time 17: Allocated Job 9
+Memory @ 17: 10 10 2 2 2 9 9 9 9 4 4 4 5 5 - - - - - -
+Time 18: Job 10 SLEEP
+Memory @ 18: 10 10 2 2 2 9 9 9 9 4 4 4 5 5 - - - - - -
+Time 19: Job 2 ENDED
+Time 19: Allocated Job 10
+Time 19: Allocated Job 6
+Memory @ 19: 10 10 10 10 - 9 9 9 9 4 4 4 5 5 6 6 6 - - -
+Time 20: Allocated Job 5
+Memory @ 20: 10 10 10 10 - 9 9 9 9 4 4 4 5 5 6 6 6 5 5 -
+Time 21: Job 9 SLEEP
+Time 21: Replaced Sleeping Job 5
+Time 21: Replaced Sleeping Job 4
+Time 21: Allocated Job 4
+Memory @ 21: 10 10 10 10 - 9 9 9 9 4 4 4 - - 6 6 6 5 5 -
+Time 22: Replaced Sleeping Job 10
+Time 22: Replaced Sleeping Job 9
+Time 22: Job 12 WAITING
+Time 22: Allocated Job 8
+Memory @ 22: - - 10 10 8 8 8 - - 4 4 4 - - 6 6 6 5 5 -
+Memory @ 23: - - 10 10 8 8 8 - - 4 4 4 - - 6 6 6 5 5 -
+Memory @ 24: - - 10 10 8 8 8 - - 4 4 4 - - 6 6 6 5 5 -
+Time 25: Job 6 ENDED
+Memory @ 25: - - 10 10 8 8 8 - - 4 4 4 - - - - - 5 5 -
+Memory @ 26: - - 10 10 8 8 8 - - 4 4 4 - - - - - 5 5 -
+Memory @ 27: - - 10 10 8 8 8 - - 4 4 4 - - - - - 5 5 -
+Time 28: Allocated Job 9
+Memory @ 28: - - 10 10 8 8 8 - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 29: - - 10 10 8 8 8 - - 4 4 4 9 9 9 9 9 5 5 -
+Time 30: Job 10 ENDED
+Time 30: Job 5 SLEEP
+Memory @ 30: - - - - 8 8 8 - - 4 4 4 9 9 9 9 9 5 5 -
+Time 31: Job 8 ENDED
+Memory @ 31: - - - - - - - - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 32: - - - - - - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 33: Job 4 SLEEP
+Time 33: Allocated Job 5
+Memory @ 33: 5 5 - - - - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 34: Allocated Job 4
+Memory @ 34: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 35: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 36: Job 5 SLEEP
+Memory @ 36: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 37: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 38: Allocated Job 5
+Memory @ 38: 5 5 4 4 4 5 5 - - 4 4 4 9 9 9 9 9 5 5 -
+Time 39: Job 9 ENDED
+Memory @ 39: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 40: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 41: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 42: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 43: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Time 44: Job 4 ENDED
+Memory @ 44: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 45: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 46: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 47: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Time 48: Job 5 ENDED
+Memory @ 48: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 49: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 50: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 51: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 52: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 53: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+
+FINAL MEMORY STATE
+5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+
+
+
+======================================================================
+BEST FIT SIMULATION
+======================================================================
+Memory @ 0: - - - - - - - - - - - - - - - - - - - -
+Time 1: Allocated Job 1
+Memory @ 1: 1 1 - - - - - - - - - - - - - - - - - -
+Time 2: Allocated Job 2
+Memory @ 2: 1 1 2 2 2 - - - - - - - - - - - - - - -
+Time 3: Allocated Job 3
+Memory @ 3: 1 1 2 2 2 3 3 3 3 - - - - - - - - - - -
+Time 4: Allocated Job 4
+Memory @ 4: 1 1 2 2 2 3 3 3 3 4 4 4 - - - - - - - -
+Time 5: Allocated Job 5
+Memory @ 5: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 - - - - - -
+Time 6: Allocated Job 6
+Memory @ 6: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 - - -
+Time 7: Allocated Job 7
+Memory @ 7: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 7 7 -
+Time 8: Job 1 ENDED
+Time 8: Job 8 WAITING
+Memory @ 8: - - 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 7 7 -
+Time 9: Job 3 ENDED
+Time 9: Job 9 WAITING
+Memory @ 9: - - 2 2 2 - - - - 4 4 4 5 5 6 6 6 7 7 -
+Time 10: Job 2 SLEEP
+Time 10: Job 4 SLEEP
+Time 10: Allocated Job 10
+Memory @ 10: 10 10 2 2 2 - - - - 4 4 4 5 5 6 6 6 7 7 -
+Time 11: Allocated Job 11
+Memory @ 11: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 6 6 6 7 7 -
+Time 12: Job 6 SLEEP
+Time 12: Replaced Sleeping Job 2
+Time 12: Replaced Sleeping Job 4
+Time 12: Replaced Sleeping Job 6
+Time 12: Job 12 WAITING
+Memory @ 12: 10 10 - - - 11 11 11 11 - - - 5 5 - - - 7 7 -
+Time 13: Job 7 SLEEP
+Time 13: Allocated Job 2
+Time 13: Allocated Job 4
+Time 13: Replaced Sleeping Job 7
+Time 13: Allocated Job 13
+Time 13: Job 7 WAITING
+Memory @ 13: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 13 13 13 13 13 -
+Time 14: Job 5 SLEEP
+Memory @ 14: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 13 13 13 13 13 -
+Memory @ 15: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 13 13 13 13 13 -
+Time 16: Job 13 ENDED
+Memory @ 16: 10 10 2 2 2 11 11 11 11 4 4 4 5 5 - - - - - -
+Time 17: Job 11 ENDED
+Time 17: Job 4 SLEEP
+Time 17: Allocated Job 9
+Memory @ 17: 10 10 2 2 2 9 9 9 9 4 4 4 5 5 - - - - - -
+Time 18: Job 10 SLEEP
+Memory @ 18: 10 10 2 2 2 9 9 9 9 4 4 4 5 5 - - - - - -
+Time 19: Job 2 ENDED
+Time 19: Allocated Job 10
+Time 19: Allocated Job 6
+Memory @ 19: 10 10 10 10 - 9 9 9 9 4 4 4 5 5 6 6 6 - - -
+Time 20: Allocated Job 5
+Memory @ 20: 10 10 10 10 - 9 9 9 9 4 4 4 5 5 6 6 6 5 5 -
+Time 21: Job 9 SLEEP
+Time 21: Replaced Sleeping Job 5
+Time 21: Replaced Sleeping Job 4
+Time 21: Allocated Job 4
+Memory @ 21: 10 10 10 10 - 9 9 9 9 4 4 4 - - 6 6 6 5 5 -
+Time 22: Replaced Sleeping Job 10
+Time 22: Replaced Sleeping Job 9
+Time 22: Job 12 WAITING
+Time 22: Allocated Job 8
+Memory @ 22: - - 10 10 8 8 8 - - 4 4 4 - - 6 6 6 5 5 -
+Memory @ 23: - - 10 10 8 8 8 - - 4 4 4 - - 6 6 6 5 5 -
+Memory @ 24: - - 10 10 8 8 8 - - 4 4 4 - - 6 6 6 5 5 -
+Time 25: Job 6 ENDED
+Memory @ 25: - - 10 10 8 8 8 - - 4 4 4 - - - - - 5 5 -
+Memory @ 26: - - 10 10 8 8 8 - - 4 4 4 - - - - - 5 5 -
+Memory @ 27: - - 10 10 8 8 8 - - 4 4 4 - - - - - 5 5 -
+Time 28: Allocated Job 9
+Memory @ 28: - - 10 10 8 8 8 - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 29: - - 10 10 8 8 8 - - 4 4 4 9 9 9 9 9 5 5 -
+Time 30: Job 10 ENDED
+Time 30: Job 5 SLEEP
+Memory @ 30: - - - - 8 8 8 - - 4 4 4 9 9 9 9 9 5 5 -
+Time 31: Job 8 ENDED
+Memory @ 31: - - - - - - - - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 32: - - - - - - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 33: Job 4 SLEEP
+Time 33: Allocated Job 5
+Memory @ 33: 5 5 - - - - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 34: Allocated Job 4
+Memory @ 34: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 35: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 36: Job 5 SLEEP
+Memory @ 36: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Memory @ 37: 5 5 4 4 4 - - - - 4 4 4 9 9 9 9 9 5 5 -
+Time 38: Allocated Job 5
+Memory @ 38: 5 5 4 4 4 5 5 - - 4 4 4 9 9 9 9 9 5 5 -
+Time 39: Job 9 ENDED
+Memory @ 39: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 40: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 41: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 42: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 43: 5 5 4 4 4 5 5 - - 4 4 4 - - - - - 5 5 -
+Time 44: Job 4 ENDED
+Memory @ 44: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 45: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 46: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Memory @ 47: 5 5 - - - 5 5 - - 4 4 4 - - - - - 5 5 -
+Time 48: Job 5 ENDED
+Memory @ 48: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 49: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 50: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 51: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 52: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+Memory @ 53: 5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+
+FINAL MEMORY STATE
+5 5 - - - - - - - 4 4 4 - - - - - 5 5 -
+
+
+
+======================================================================
+WORST FIT SIMULATION
+======================================================================
+Memory @ 0: - - - - - - - - - - - - - - - - - - - -
+Time 1: Allocated Job 1
+Memory @ 1: 1 1 - - - - - - - - - - - - - - - - - -
+Time 2: Allocated Job 2
+Memory @ 2: 1 1 2 2 2 - - - - - - - - - - - - - - -
+Time 3: Allocated Job 3
+Memory @ 3: 1 1 2 2 2 3 3 3 3 - - - - - - - - - - -
+Time 4: Allocated Job 4
+Memory @ 4: 1 1 2 2 2 3 3 3 3 4 4 4 - - - - - - - -
+Time 5: Allocated Job 5
+Memory @ 5: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 - - - - - -
+Time 6: Allocated Job 6
+Memory @ 6: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 - - -
+Time 7: Allocated Job 7
+Memory @ 7: 1 1 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 7 7 -
+Time 8: Job 1 ENDED
+Time 8: Job 8 WAITING
+Memory @ 8: - - 2 2 2 3 3 3 3 4 4 4 5 5 6 6 6 7 7 -
+Time 9: Job 3 ENDED
+Time 9: Job 9 WAITING
+Memory @ 9: - - 2 2 2 - - - - 4 4 4 5 5 6 6 6 7 7 -
+Time 10: Job 2 SLEEP
+Time 10: Job 4 SLEEP
+Time 10: Allocated Job 10
+Memory @ 10: - - 2 2 2 10 10 - - 4 4 4 5 5 6 6 6 7 7 -
+Time 11: Replaced Sleeping Job 2
+Time 11: Allocated Job 11
+Memory @ 11: 11 11 11 11 - 10 10 - - 4 4 4 5 5 6 6 6 7 7 -
+Time 12: Job 6 SLEEP
+Time 12: Replaced Sleeping Job 4
+Time 12: Replaced Sleeping Job 6
+Time 12: Job 12 WAITING
+Memory @ 12: 11 11 11 11 - 10 10 - - - - - 5 5 - - - 7 7 -
+Time 13: Job 7 SLEEP
+Time 13: Allocated Job 2
+Time 13: Allocated Job 4
+Time 13: Replaced Sleeping Job 7
+Time 13: Job 13 WAITING
+Time 13: Allocated Job 7
+Memory @ 13: 11 11 11 11 - 10 10 2 2 2 - - 5 5 4 4 4 7 7 -
+Time 14: Job 5 SLEEP
+Memory @ 14: 11 11 11 11 - 10 10 2 2 2 - - 5 5 4 4 4 7 7 -
+Memory @ 15: 11 11 11 11 - 10 10 2 2 2 - - 5 5 4 4 4 7 7 -
+Time 16: Job 7 ENDED
+Memory @ 16: 11 11 11 11 - 10 10 2 2 2 - - 5 5 4 4 4 - - -
+Time 17: Job 11 ENDED
+Time 17: Job 4 SLEEP
+Time 17: Allocated Job 9
+Memory @ 17: 9 9 9 9 - 10 10 2 2 2 - - 5 5 4 4 4 - - -
+Time 18: Job 10 SLEEP
+Memory @ 18: 9 9 9 9 - 10 10 2 2 2 - - 5 5 4 4 4 - - -
+Time 19: Job 2 ENDED
+Time 19: Allocated Job 10
+Time 19: Allocated Job 6
+Memory @ 19: 9 9 9 9 - 10 10 10 10 6 6 6 5 5 4 4 4 - - -
+Time 20: Allocated Job 5
+Memory @ 20: 9 9 9 9 - 10 10 10 10 6 6 6 5 5 4 4 4 5 5 -
+Time 21: Job 9 SLEEP
+Time 21: Replaced Sleeping Job 5
+Time 21: Replaced Sleeping Job 4
+Time 21: Allocated Job 4
+Memory @ 21: 9 9 9 9 - 10 10 10 10 6 6 6 4 4 4 - - 5 5 -
+Time 22: Replaced Sleeping Job 10
+Time 22: Replaced Sleeping Job 9
+Time 22: Allocated Job 12
+Time 22: Job 8 WAITING
+Memory @ 22: 12 12 12 12 12 12 - 10 10 6 6 6 4 4 4 - - 5 5 -
+Memory @ 23: 12 12 12 12 12 12 - 10 10 6 6 6 4 4 4 - - 5 5 -
+Memory @ 24: 12 12 12 12 12 12 - 10 10 6 6 6 4 4 4 - - 5 5 -
+Time 25: Job 6 ENDED
+Memory @ 25: 12 12 12 12 12 12 - 10 10 - - - 4 4 4 - - 5 5 -
+Memory @ 26: 12 12 12 12 12 12 - 10 10 - - - 4 4 4 - - 5 5 -
+Memory @ 27: 12 12 12 12 12 12 - 10 10 - - - 4 4 4 - - 5 5 -
+Time 28: Job 9 WAITING
+Memory @ 28: 12 12 12 12 12 12 - 10 10 - - - 4 4 4 - - 5 5 -
+Memory @ 29: 12 12 12 12 12 12 - 10 10 - - - 4 4 4 - - 5 5 -
+Time 30: Job 10 ENDED
+Time 30: Job 5 SLEEP
+Memory @ 30: 12 12 12 12 12 12 - - - - - - 4 4 4 - - 5 5 -
+Memory @ 31: 12 12 12 12 12 12 - - - - - - 4 4 4 - - 5 5 -
+Memory @ 32: 12 12 12 12 12 12 - - - - - - 4 4 4 - - 5 5 -
+Time 33: Job 4 SLEEP
+Time 33: Allocated Job 5
+Memory @ 33: 12 12 12 12 12 12 5 5 - - - - 4 4 4 - - 5 5 -
+Time 34: Allocated Job 4
+Memory @ 34: 12 12 12 12 12 12 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Time 35: Job 12 ENDED
+Memory @ 35: - - - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Time 36: Job 5 SLEEP
+Memory @ 36: - - - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Memory @ 37: - - - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Time 38: Allocated Job 5
+Memory @ 38: 5 5 - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Memory @ 39: 5 5 - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Memory @ 40: 5 5 - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Memory @ 41: 5 5 - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Memory @ 42: 5 5 - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Memory @ 43: 5 5 - - - - 5 5 4 4 4 - 4 4 4 - - 5 5 -
+Time 44: Job 4 ENDED
+Memory @ 44: 5 5 - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 45: 5 5 - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 46: 5 5 - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 47: 5 5 - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Time 48: Job 5 ENDED
+Memory @ 48: - - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 49: - - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 50: - - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 51: - - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 52: - - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+Memory @ 53: - - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+
+FINAL MEMORY STATE
+- - - - - - 5 5 - - - - 4 4 4 - - 5 5 -
+
+
+
